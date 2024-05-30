@@ -12,7 +12,7 @@ My initial ideas for such a project are as follows:
 
 After some brainstorming, the Artwork Checklist app seems like something that is not only interesting but something that I have not seen before and therefore will be a challenge and a possible business venture.
 
-The premise of this App would be to allow people to not only track what famous artworks they have seen but (to enable startup growth engineering) also enable them to share with friends what museums or artworks they have seen recently. I think this could benefit museums and art galleries as it incentivises visitors to not only go again on downloading the app but can increase newcomers into the art scene. By also incentivising people to see their favourite artists' collections can further boost their want to visit museums and galleries.
+The premise of this App would be to allow people to not only track what famous artworks they have seen but (to enable startup growth engineering) also enable them to share with friends what museums or artworks they have seen recently. I think this could benefit museums and art galleries as it incentivises visitors to not only go again on downloading the app but can increase newcomers into the art scene. By also incentivising people to see their favourite artists' collections can further boost their want to visit museums and galleries. Another way to monetise this would be to enable users to buy souvenirs or prints of art and artists they have visited. 
 ### Potential Blockers
 Possible blockers for this project would be getting all the artwork data from the museums and art galleries as I am sure this data is pretty sensitive to them. Another blocker is the method of ticking off the art pieces, as there can be hundreds or thousands of art pieces in a single gallery. some initial ideas for tackling this include QR codes at the end of 'collections', while also having special QR codes for infamous pieces. There is also the issue of larger museums that people may not complete in a day, for this, I think splitting them up into their respective collections would be beneficial. Another potential blocker I see is changing collections or moving art pieces, this could be handled by directly linking to a potential API or getting updates from 
 ### Data Needed
@@ -21,9 +21,7 @@ The possible data needed for each art piece would be Title, artist, time_period,
 Potential features for this app include an interactive map to see the museums - ones they have visited fully or not, a social page to share recent visits, and a way to celebrate if users collect a whole artist's collection - maybe tr0phies or collectables (lego)
 
 To ease data management an artist's collection will only include art that is available to the public as I know some art in an artist's collection is privately owned, a possible future feature.
-
-Another way to monetise this would be to enable users to buy souvenirs or prints of art and artists they have visited. 
-
+### Summary
 By combining a marketplace, a social media aspect and a collection feature, revolving around a genre that doesn't seem as digital could have alot of potential.
 
 Note: putting museum souvenirs on this app could draw attention away from the museums and galleries. stick to prints of artworks and artist merchandise, not specific museum souvenirs 
