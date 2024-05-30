@@ -24,16 +24,19 @@ To ease data management an artist's collection will only include art that is ava
 
 ### Identifying an MVP
 Using the MoSCoW method I am going to try to identify a potential MVP that I would like to complete before the end of August
+
 **Must Have**
 - user identification (profiles)
 - track a user-seen artwork
 - basic app layout
 - database of artworks and artists
+
 **Should Have**
 - Museum data
 - relations between artworks, artists and museums/galleries
 - background and information data
 - a sleek app design that's user-friendly
+
 **Could Have**
 - map of museums 
 - be able to follow friends
@@ -41,6 +44,7 @@ Using the MoSCoW method I am going to try to identify a potential MVP that I wou
 - have direct data communication between the app and museums and art galleries
 - have floor plans of museums 
 - suggestion for potential museums or galleries for the user to go to
+
 **Would Have**
 - marketplace for artist merchandise and art prints
 - social media integration with a feed of friends' activities
