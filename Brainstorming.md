@@ -21,8 +21,33 @@ The possible data needed for each art piece would be Title, artist, time_period,
 Potential features for this app include an interactive map to see the museums - ones they have visited fully or not, a social page to share recent visits, and a way to celebrate if users collect a whole artist's collection - maybe tr0phies or collectables (lego)
 
 To ease data management an artist's collection will only include art that is available to the public as I know some art in an artist's collection is privately owned, a possible future feature.
+
+### Identifying an MVP
+Using the MoSCoW method I am going to try to identify a potential MVP that I would like to complete before the end of August
+**Must Have**
+- user identification (profiles)
+- track a user-seen artwork
+- basic app layout
+- database of artworks and artists
+**Should Have**
+- Museum data
+- relations between artworks, artists and museums/galleries
+- background and information data
+- a sleek app design that's user-friendly
+**Could Have**
+- map of museums 
+- be able to follow friends
+- track what museums user has been to
+- have direct data communication between the app and museums and art galleries
+- have floor plans of museums 
+- suggestion for potential museums or galleries for the user to go to
+**Would Have**
+- marketplace for artist merchandise and art prints
+- social media integration with a feed of friends' activities
+- interactive widgets and animations for app
 ### Summary
 By combining a marketplace, a social media aspect and a collection feature, revolving around a genre that doesn't seem as digital could have alot of potential.
 
 Note: putting museum souvenirs on this app could draw attention away from the museums and galleries. stick to prints of artworks and artist merchandise, not specific museum souvenirs 
+Another note: if developed fully could be overwhelming for users so need to be careful about layout and features.
 
